@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-skills-english-tutor",
+  "description": "English writing tutor for Korean speakers - grammar checks, Korean-to-English translation, and prompt pattern tips on every prompt",
+  "owner": {
+    "name": "geusan"
+  },
+  "plugins": [
+    {
+      "name": "english-tutor",
+      "description": "Intercepts every prompt to provide grammar corrections, Korean-to-English translations, and daily prompt engineering tips. Perfect for Korean developers learning English.",
+      "version": "1.0.0",
+      "author": {
+        "name": "geusan"
+      },
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/geusan/claude-skills-english-tutor",
+      "tags": ["english", "tutor", "korean", "language-learning", "writing"]
+    }
+  ]
+}

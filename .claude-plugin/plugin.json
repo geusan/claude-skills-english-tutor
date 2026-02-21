@@ -1,0 +1,20 @@
+{
+  "name": "english-tutor",
+  "version": "1.0.0",
+  "description": "English writing tutor for Korean speakers - grammar checks, Korean-to-English translation, and prompt pattern tips on every prompt",
+  "author": {
+    "name": "geusan",
+    "url": "https://github.com/geusan"
+  },
+  "homepage": "https://github.com/geusan/claude-skills-english-tutor#readme",
+  "repository": "https://github.com/geusan/claude-skills-english-tutor",
+  "license": "MIT",
+  "keywords": [
+    "english",
+    "tutor",
+    "korean",
+    "language-learning",
+    "writing",
+    "grammar"
+  ]
+}
